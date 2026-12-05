@@ -593,7 +593,7 @@ function viewBody() {
   const pace = (c.startWeight - c.goalWeight) / (dayDiff(c.startDate, c.goalDate) / 7);
   return [
     section(t("weight"), weightChart(), h("div", { class: "stats" },
-      stat(t("latest"), latest ? `${nf(latest[1], 1)} ${t("kg")}` : t("empty"), latest ? h("span", { class: "muted" }, fdate(latest[0])) : null),
+      stat(t("latest"), latest ? `${nf(latest[1], 1)} ${t("kg")}` : t("empty"), latest ? h("span", { class: "muted" }, fdate(latest[0]), m.days[latest[0]].weightNote ? h("br") : null, tx(m.days[latest[0]].weightNote)) : null),
       stat(t("sinceStart"), latest ? `${latest[1] - c.startWeight > 0 ? "+" : ""}${nf(latest[1] - c.startWeight, 1)} ${t("kg")}` : t("empty")),
       stat(t("toGo"), latest ? `${nf(Math.max(0, latest[1] - c.goalWeight), 1)} ${t("kg")}` : t("empty")),
       stat(t("planToday"), `${nf(planNow, 1)} ${t("kg")}`),

@@ -215,5 +215,7 @@ export const EX = {
   overhead_triceps: { ar: "ترايسبس فوق الراس", de: "Trizepsdrücken über Kopf", en: "Overhead triceps extension" },
   wrist_rotations: { ar: "برم الزنود", de: "Handgelenk-Rotationen", en: "Wrist rotations" },
   knee_pushup_flow: { ar: "نزول عالركب ورجوع لورا", de: "Knie-Liegestütz-Flow", en: "Knee push-up flow" },
+  push_ups: { ar: "ضغط (Push-ups)", de: "Liegestütze", en: "Push-ups" },
+  pull_ups: { ar: "عقلة (Pull-ups)", de: "Klimmzüge", en: "Pull-ups" },
   kickboxing: { ar: "كيك بوكسينغ", de: "Kickboxen", en: "Kickboxing" },
 };
