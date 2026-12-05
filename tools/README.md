@@ -22,4 +22,11 @@ Later records win (ordered by `ts`). Records with an `id` replace earlier record
 | `meal` | `id`, `date`, `time`, `name` `{ar,de,en}`, `kcal`, `p`, `c`, `f`, `fib`, `salt`, `src` (`label`/`estimate`/`mixed`), `caffeine`, `note` |
 | `block` | `id`, `date`, `start`, `end`, `cat`, `label` `{ar,de,en}`, `approx` |
 | `workout` | `id`, `date`, `start`, `minutes`, `title`, `items`: `[{ex, kg, reps, sets, sec, min, km, perArm, note}]` |
+| `plan` | `date`, `data`: `blocks` `[{start, end, cat, label, approx}]`, `budgets` `{cat: hours}`, `bed`, `wake`, `meals` `["12:00","18:00"]`. A later plan for the same date replaces the earlier one. |
+| `event` | `id`, `kind` (`exam`/`appointment`/`deadline`/`trip`/`holiday`), `date`, `end`, `time`, `until`, `title` `{ar,de,en}`, `place`, `note`, `area`, `project` |
+| `progress` | `id`, `project`, `item`, `status` (`done`/`almost`), `date` |
 | `delete` | `id` of the record to remove |
+
+`config.data` also holds `projects` `[{id, cat, area, mode, deadline, name, goal, weekly, next, milestones, chapters}]`,
+`cats` (personal time categories with `color`, `area` and names) and `name`.
+Areas: `body`, `mind`, `learning`, `work`, `people`, `basics`. Project modes: `focus`, `maintain`, `paused`, `planned`, `done`.
