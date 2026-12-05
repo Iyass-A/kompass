@@ -1,0 +1,3 @@
+*.plain.json
+private/
+node_modules/
